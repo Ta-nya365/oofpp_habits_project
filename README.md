@@ -75,7 +75,6 @@ The SQLite database is stored locally in `habits.db`. The application does not t
 
 The project was verified in a Python 3.13.5 environment. The automated test suite reports **24 passed**. A command-line smoke test also verified first-run seeding, listing the five sample habits, opening the analytics menu, and exiting cleanly. The application targets Python 3.7 or later and uses only the Python standard library at runtime; however, a separate execution on Python 3.7 has not been performed.
 
-Before submitting, the student should run the application on the computer used for assessment, review any tutor feedback, replace the GitHub URL placeholder in the abstract, and confirm that the public GitHub repository and final code ZIP contain identical project files.
 
 ## Public repository
 
