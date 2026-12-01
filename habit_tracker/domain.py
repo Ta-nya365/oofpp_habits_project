@@ -1,8 +1,7 @@
 """This module contains the main rules and functions used to manage habits.
 
-It focuses on how habits work, without dealing with the database
-or the command-line interface. This also makes it easier to test
-the different functions.
+It handles how habits are created, completed and tracked. It also
+calculates streaks and checks whether a habit has been missed.
 """
 
 from dataclasses import dataclass, field
