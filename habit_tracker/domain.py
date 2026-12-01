@@ -1,7 +1,8 @@
-"""Domain model for the habit tracker.
+"""This module contains the main rules and functions used to manage habits.
 
-This module contains the business rules for habits. It deliberately has no
-SQLite or command-line dependencies, which makes the rules easy to test.
+It focuses on how habits work, without dealing with the database
+or the command-line interface. This also makes it easier to test
+the different functions.
 """
 
 from dataclasses import dataclass, field
