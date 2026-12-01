@@ -79,4 +79,4 @@ Before submitting, the student should run the application on the computer used f
 
 ## Public repository
 
-Repository URL (to be replaced with the actual public URL after publishing): `https://github.com/<YOUR_GITHUB_USERNAME>/oofpp_habits_project`
+Repository URL (to be replaced with the actual public URL after publishing): `[https://github.com/Ta-nya365/oofpp_habits_project]`
