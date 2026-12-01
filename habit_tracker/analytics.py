@@ -1,8 +1,7 @@
-"""Functional analytics over habit collections.
+"""This module contains functions used to analyse tracked habits.
 
-The functions do not mutate habits or access the database.
-They accept data, derive a result, and return it, which keeps analytics
-independent from storage and presentation.
+It helps to filter habits, calculate streaks and identify missed
+periods so that users can keep track of their progress.
 """
 
 from datetime import date, datetime, timedelta
