@@ -1,6 +1,6 @@
 """Functional analytics over habit collections.
 
-The functions in this module do not mutate habits or access the database.
+The functions do not mutate habits or access the database.
 They accept data, derive a result, and return it, which keeps analytics
 independent from storage and presentation.
 """
