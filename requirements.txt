@@ -1,0 +1,3 @@
+# Runtime: Python 3.7+ (standard library only)
+# Development/test dependency; pip selects a compatible release for the active Python.
+pytest>=7.0,<10.0
